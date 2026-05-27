@@ -1,0 +1,77 @@
+#header{
+    display: flex;
+    justify-content: space-between;
+    background-color:darkslateblue;
+}
+
+#logo-header{
+    width: 30px;
+    height: 30px;
+}
+
+#nave-header{
+    color: white;
+    background-color: darkslateblue;
+    border-radius: 25px;
+    padding: 5px;
+    margin: auto;
+}
+
+#hero{
+    display:flex;
+    flex-direction: column;
+    background-image: url(https://img.freepik.com/fotos-premium/concepto-compras-entrega-linea-espacio-copia-sobre-fondo-azul-tienda-comercio-electronico-empresas-entregas-representacion-ilustracion-3d_10307-1604.jpg);
+    align-items: center;
+    justify-content: center;
+}
+
+#btn-hero{
+    margin: 50px;
+    color: white;
+    background-color:blueviolet;
+    border-radius: 25px;
+    padding: 5px;
+}
+
+#productos{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 15px;
+    align-items: center;
+    justify-items: center;
+}
+
+#title-carta{
+    text-align: center;
+}
+
+#p-card{
+    color: blueviolet;
+    font-size: 30px;
+    text-align: center;
+}
+
+#btn-productos{
+    color: white;
+    background-color:blueviolet;
+    border-radius: 25px;
+    padding: 5px;
+}
+
+#img-productos{
+    width: 250px;
+    height: 200px;
+}
+
+#footer{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    background-color: black;
+}
+
+#img-foot{
+    width: 50px;
+    height: 50px;
+}
